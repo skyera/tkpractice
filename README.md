@@ -3,6 +3,10 @@ Python tkinter
 
 Run `python run_practice.py` to browse and launch the examples.
 
+Run `python ttk_option_menu.py` to change the alignment of a text preview with
+a themed dropdown menu. The example shows how `ttk.OptionMenu` sets a default
+choice and passes each new selection to a callback.
+
 `python persistence_demo.py` demonstrates saving and reloading JSON preferences
 and creating, reading, updating, and deleting SQLite tasks. It requires only the
 Python standard library and stores data in `~/.tkpractice/persistence`. Settings
